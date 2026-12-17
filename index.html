@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FizzOvO Portfolio</title>
+<style>
+  :root{--bg:#0f1115;--card:#1a1e27;--text:#e8eaf0;--muted:#9aa3b2;--accent:#ff4655;--border:#2a2f3a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+  header{border-bottom:3px solid var(--accent);padding-bottom:24px;margin-bottom:36px}
+  h1{font-size:2rem;letter-spacing:.02em}
+  .sub{color:var(--muted);margin-top:6px}
+  .lead{margin:20px 0 36px}
+  h2{font-size:1.25rem;margin:36px 0 16px;border-left:4px solid var(--accent);padding-left:10px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;margin-bottom:16px}
+  .card h3{font-size:1.1rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card a{display:inline-block;margin-top:12px;color:#fff;background:var(--accent);text-decoration:none;padding:8px 18px;border-radius:8px;font-size:.9rem}
+  .card a:hover{opacity:.85}
+  ul.works{list-style:none}
+  ul.works li{padding:10px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  ul.works a{color:var(--text);text-decoration:none}
+  ul.works a:hover{color:var(--accent)}
+  ul.works span{color:var(--muted);font-size:.9rem}
+  footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>FizzOvO Portfolio</h1>
+    <p class="sub">ヒューマンアカデミー名古屋校eスポーツカレッジ 1年</p>
+  </header>
+
+  <p class="lead">VALORANTのプロ試合分析を中心に、試合映像の解析からプレイブック制作・公開までを一貫して行っています。あわせて、自身のプレイ解析やエイム練習支援のためのツールを開発・公開しています。</p>
+
+  <h2>代表作</h2>
+
+  <div class="card">
+    <h3>LOUD Sunset プレイブック</h3>
+    <p>LOUDのSunsetにおける同一構成の全10試合・225ラウンドを解析し、構成・ラウンド傾向・勝因／敗因をまとめたWebページ形式のプレイブックです。</p>
+    <a href="https://fizz-ovo.github.io/loud-sunset/">プレイブックを見る</a>
+  </div>
+
+  <div class="card">
+    <h3>個人リプレイ解析サイト</h3>
+    <p>自身のVALORANTリプレイ（.vrf）を解析し、勝因・敗因、ストッピング、着弾分布、マップ別傾向などを自動集計するサイトです。</p>
+    <a href="https://fizz-ovo.github.io/vrf-analysis/">解析サイトを見る</a>
+  </div>
+
+  <h2>その他の制作物</h2>
+  <ul class="works">
+    <li><a href="https://fizz-ovo.github.io/loud-haven/">LOUD Haven プレイブック</a><span>3試合・69ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/loud-lotus/">LOUD Lotus プレイブック</a><span>6試合・113ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/kc-lotus/">Karmine Corp Lotus プレイブック</a><span>6試合・125ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/vitality-abyss-playbook/">Team Vitality Abyss プレイブック</a><span>3試合・64ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/100t-abyss/">100 Thieves Abyss プレイブック</a><span>2試合・34ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/srb-abyss/">SRB Abyss プレイブック</a><span>4試合・83ラウンド</span></li>
+    <li><a href="https://fizz-ovo.github.io/srb-bind/">SRB Bind プレイブック</a><span>4試合・75ラウンド</span></li>
+    <li><a href="https://github.com/Fizz-OvO/vrf-karte">VRFカルテ</a><span>リプレイ解析配布ツール</span></li>
+    <li><a href="https://fizz-ovo.github.io/kovaaks-aim-analyzer/">KovaaksAnalyzer</a><span>エイム分析ダッシュボード</span></li>
+    <li><a href="https://fizz-ovo.github.io/vision-training/">EYE TRACKING TRAINER</a><span>視線移動トレーニング</span></li>
+  </ul>
+
+  <footer>
+    GitHub: <a href="https://github.com/Fizz-OvO">github.com/Fizz-OvO</a>
+  </footer>
+</div>
+</body>
+</html>
